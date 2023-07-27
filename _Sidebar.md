@@ -1,2 +1,2 @@
 # Table of Contents
-## [task 1] (link.com)
+## [task 1](link.com)
