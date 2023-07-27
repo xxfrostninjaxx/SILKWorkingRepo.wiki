@@ -5,7 +5,7 @@
 ### [Business Model](Business-Model)
 ### [Investor Profiles](Investor-Profiles)
 ### [Borrower Profiles](Borrower-Profiles)
-#### [Premium Membership](Premium-Membership)
+* [Premium Membership](Premium-Membership)
 ### [Tokenomics](Tokenomics)
 ### [Research Questions](Research-Questions)
 
