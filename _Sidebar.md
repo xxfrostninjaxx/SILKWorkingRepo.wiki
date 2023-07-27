@@ -1,14 +1,15 @@
-# Project Plan
+## Table of Contents
+**## MINIMUM VIABLE PRODUCT**
+## VISION AND MISSION ## 
+## P2P OPTION COMPONENTS ##
+## MONETIZATION ASSESSMENT ##
 
-## Project Name
+## LOAN CONTRACTING AND RISK ## 
+## INVESTOR PROFILES ##
+## BORROWER PROFILES ## 
+## TOKENOMICS ##
+## RESEARCH QUESTIONS ## 
 
-## Project Goals
-
-## Project Timeline
-
-## Project Resources
-
-## References
-
+# RESOURCES #
 * [Markdown Guide](https://www.markdownguide.org/)
 * [Markdown Cheat Sheet](https://daringfireball.net/projects/markdown/syntax)
