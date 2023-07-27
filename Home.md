@@ -2,13 +2,7 @@ TEMPLATE
 # H1
 
 ## H2
-*  [[How to Use]]
-*  [[UI Overview]]
-*  [[Writing Prompts]]
-*  [[Inpainting]]
-*  [[Run on Multiple GPUs]]
-*  [[Model Merging]]
-*  [[Custom Modifiers]]
+*  Bullet
 
 ## H2
 *  [[Troubleshooting]]
@@ -23,4 +17,4 @@ TEMPLATE
 
 *** HR
 ## Interesting Internet Ressources
-* [Glossary of Stable Diffusion related terms](https://theally.notion.site/The-Definitive-Stable-Diffusion-Glossary-1d1e6d15059c41e6a6b4306b4ecd9df9)
+* [Anchor Text](https://examplelink.com)
