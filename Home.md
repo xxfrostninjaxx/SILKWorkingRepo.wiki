@@ -1,7 +1,7 @@
 TEMPLATE
-# Welcome to Source Innovative Lending Wiki
+# H1
 
-## Using the Software
+## H2
 *  [[How to Use]]
 *  [[UI Overview]]
 *  [[Writing Prompts]]
@@ -10,7 +10,7 @@ TEMPLATE
 *  [[Model Merging]]
 *  [[Custom Modifiers]]
 
-## Installation
+## H3
 *  [[Troubleshooting]]
 *  [[Config settings]]
 *  [[The beta channel]]
