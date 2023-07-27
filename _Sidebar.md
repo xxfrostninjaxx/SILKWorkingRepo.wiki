@@ -4,10 +4,9 @@
 ### [P2P OPTION COMPONENTS](P2P-option-component)
 ### [Business Model](Business-Model)
 ### [Investor Profiles](Investor-Profiles)
-
-## BORROWER PROFILES ## 
-## TOKENOMICS ##
-## RESEARCH QUESTIONS ## 
+### [Borrower Profiles](Borrower-Profiles)
+### [Tokenomics](Tokenomics)
+### [Research Questions](Research-Questions)
 
 # RESOURCES #
 * [Markdown Guide](https://www.markdownguide.org/)
