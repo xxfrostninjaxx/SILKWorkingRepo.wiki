@@ -5,6 +5,7 @@
 ### [Business Model](Business-Model)
 ### [Investor Profiles](Investor-Profiles)
 ### [Borrower Profiles](Borrower-Profiles)
+#### Premium Membership
 ### [Tokenomics](Tokenomics)
 ### [Research Questions](Research-Questions)
 
