@@ -11,4 +11,4 @@
 ## References
 
 * [Markdown Guide](https://www.markdownguide.org/)
-* [Markdown Cheat Sheet](https://github.github.io/markdown-cheat-sheet/)
+* [Markdown Cheat Sheet](https://daringfireball.net/projects/markdown/syntax)
