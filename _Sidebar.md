@@ -1,5 +1,5 @@
 # Table of Contents
-## MINIMUM VIABLE PRODUCT ##
+## [Minimum Viable Product](Minimum Viable Product) ##
 ## VISION AND MISSION ## 
 ## P2P OPTION COMPONENTS ##
 ## MONETIZATION ASSESSMENT ##
