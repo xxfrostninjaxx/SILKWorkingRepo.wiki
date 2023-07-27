@@ -1,3 +1,3 @@
 for you to learn how to use the wiki
 
-Some of these words <ins>will be underlined</ins>.
+test <a href=“mailto:webmaster@rcma.org”>Contact Us</a>
