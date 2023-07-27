@@ -1,3 +1,4 @@
+TEMPLATE
 ## Using the software
 *  [[How to Use]]
 *  [[UI Overview]]
