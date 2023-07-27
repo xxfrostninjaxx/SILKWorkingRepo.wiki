@@ -1,7 +1,7 @@
 # Table of Contents
-## [Minimum Viable Product](Minimum-Viable-Product)
+* [Minimum Viable Product](Minimum-Viable-Product)
 * [Vision and Mission](Vision-and-Mission)
-* P2P OPTION COMPONENTS(P2P-option-component
+* P2P OPTION COMPONENTS](P2P-option-component)
 * [Business Model][Business-Model]
 
 ## LOAN CONTRACTING AND RISK ## 
