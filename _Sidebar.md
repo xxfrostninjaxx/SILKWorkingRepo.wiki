@@ -1,7 +1,7 @@
 # TABLE OF CONTENTS
-## PROJECT
-### SUB-PROJECT
+## [PROJECT](page name)
+### [SUB-PROJECT](page name)
 
 
-# RESOURCES
-##
+# RESOURCES (keep at end)
+## (page name)
