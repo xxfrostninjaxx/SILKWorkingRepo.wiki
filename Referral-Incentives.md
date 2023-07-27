@@ -1,4 +1,4 @@
-# List of Ideas #
+# Ideas
 ***
 **Dynamic Rewards**
 
