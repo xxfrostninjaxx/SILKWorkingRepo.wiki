@@ -1,4 +1,4 @@
-# Using the software
+# Table of Contents
 *  [[How to Use]]
 *  [[UI Overview]]
 *  [[Writing Prompts]]
