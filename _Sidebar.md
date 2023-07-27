@@ -3,5 +3,7 @@
 ### [SUB-PROJECT](page name)
 
 
+***
+
 # RESOURCES (keep at end)
 ## (page name)
