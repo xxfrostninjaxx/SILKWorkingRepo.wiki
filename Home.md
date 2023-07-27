@@ -10,13 +10,13 @@ TEMPLATE
 *  [[Model Merging]]
 *  [[Custom Modifiers]]
 
-## H3
+## H2
 *  [[Troubleshooting]]
 *  [[Config settings]]
 *  [[The beta channel]]
 *  [[xFormers]]
 
-## Downloadable Content
+## H2
 * [[Custom Models]]
 * [[UI Plugins]]
 * [[VAE Variational Auto Encoder]]
