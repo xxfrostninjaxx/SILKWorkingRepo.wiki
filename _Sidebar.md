@@ -4,7 +4,6 @@
 ### [P2P OPTION COMPONENTS](P2P-option-component)
 ### [Business Model](Business-Model)
 * [Referral Incentives](Referral-Incentives)
-** test
 ### [Investor Profiles](Investor-Profiles)
 ### [Borrower Profiles](Borrower-Profiles)
 * [Premium Membership](Premium-Membership)
