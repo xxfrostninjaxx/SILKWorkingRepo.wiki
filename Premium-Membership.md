@@ -1,10 +1,8 @@
 ## Premium Philosophy
-
 * Premium features should be based on use.
 * If something can only be sustainably offered as a premium feature, it should be offered rather than not given at all.
 
-## Premium Features
-
+## Potential Ideas
 * AI-Powered Loan Analysis
 * Premium Loan Listings
 * AI-Powered Borrower Matching
