@@ -1,4 +1,7 @@
 # TABLE OF CONTENTS
+
+***
+
 ## [PROJECT](page name)
 ### [SUB-PROJECT](page name)
 
