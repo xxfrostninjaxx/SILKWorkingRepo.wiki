@@ -1,4 +1,3 @@
-Dylan O’Berry 
 	Our premium philosophy, at least right now, should be “if something can only be sustainably offered as a premium feature, it should be offered rather than not given at all”, and that premium features should be based on use. What I do not have enough information about the costs for a premium membership, what I can suggest is focusing on sustainable integration of uses that could end up moving our conversion rates like AI.
 AI-Powered Loan Analysis: This feature could provide a detailed analysis of each loan using AI. It could predict the likelihood of repayment, estimate the potential return, and provide other valuable insights. Users could pay a small fee each time they use this feature.
 Premium Loan Listings: Borrowers could pay a fee to have their loan requests listed as premium. These listings could be highlighted in some way and given priority in search results, which could help them attract more lenders.
