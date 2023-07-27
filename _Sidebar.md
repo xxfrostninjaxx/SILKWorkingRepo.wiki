@@ -1,4 +1,4 @@
-# Table of Contents
+# TABLE OF CONTENTS
 ## PROJECT
 ## [task 1]()
 ### [task 1.1]()
