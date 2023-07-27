@@ -1,15 +1,15 @@
-## Table of Contents
+# Table of Contents
 
 - [[Home]]
 - [[Getting Started]]
 
-## Architecture
+# Architecture
 
 - [[Authentication Flow]]
 - [[Administration]]
 ...
 
-## Infrastructure
+# Infrastructure
 
 - [[Cron Jobs]]
 - [[Deployment Procedure]]
