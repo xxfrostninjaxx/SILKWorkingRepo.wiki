@@ -1,5 +1,5 @@
 TEMPLATE
-# Welcome to the stable-diffusion-ui wiki!
+# Welcome to Source Innovative Lending Wiki
 
 ## Using the Software
 *  [[How to Use]]
